@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=170&section=header&color=0:0b1220,100:2563eb&text=Shubham%20Borad&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Shu%20%C2%B7%20builder%20%C2%B7%20AI%20agent%20operator&descAlignY=60&descSize=16" alt="Shubham Borad (Shu), builder and AI agent operator" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=170&section=header&color=0:0b1220,100:2563eb&text=Shubham%20Borad&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Shu%20%C2%B7%20builder%20%C2%B7%20AI%20agent%20operator&descAlignY=60&descSize=16" alt="Shubham Borad, builder and AI agent operator" width="100%" />
 </p>
 
 <h3 align="center">I turn complex AI systems into simple ones.</h3>
