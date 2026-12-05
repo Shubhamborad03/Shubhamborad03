@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=170&section=header&color=0:0b1220,100:2563eb&text=Shubham%20Borad&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Shu%20%C2%B7%20builder%20%C2%B7%20AI%20agent%20operator&descAlignY=60&descSize=16" alt="Shubham Borad, builder and AI agent operator" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=170&section=header&color=0:0b1220,100:2563eb&text=Shubham%20Borad%20(Shu)&fontColor=ffffff&fontSize=40&fontAlignY=38&desc=Builder%20%C2%B7%20AI%20agent%20operator&descAlignY=60&descSize=16" alt="Shubham Borad (Shu), builder and AI agent operator" width="100%" />
 </p>
 
-<h3 align="center">I turn complex AI systems into simple ones.</h3>
+<h3 align="center">We turn complex AI systems into simple ones.</h3>
 
 <p align="center">
   Based in Ahmedabad, India. Building for Australian businesses.<br />
@@ -13,7 +13,7 @@
   <a href="https://www.linkedin.com/in/shubham-borad-5b1224230/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://www.wolf-ai.com.au/"><img src="https://img.shields.io/badge/Wolf%20AI-0b1220?style=for-the-badge" alt="Wolf AI" /></a>
   <a href="https://yourbuild.ai/"><img src="https://img.shields.io/badge/YourBuild-2563eb?style=for-the-badge" alt="YourBuild" /></a>
-  <a href="mailto:shubhampatel03.22@gmail.com"><img src="https://img.shields.io/badge/Email-444444?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:dev@wolf-ai.com.au"><img src="https://img.shields.io/badge/Email-444444?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <!-- TODO(Shu): add your X handle here as a fifth badge. Grok for Builders reviewers will look for it. -->
@@ -40,7 +40,7 @@
   <a href="https://chromewebstore.google.com/detail/nfplcciocockpnjlpfhnkjfkkmkmklpj"><img src="https://img.shields.io/badge/Chrome%20Web%20Store-Open%20listing-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Wingman on the Chrome Web Store" /></a>
 </p>
 <p>
-  <img src="https://img.shields.io/chrome-web-store/users/nfplcciocockpnjlpfhnkjfkkmkmklpj?style=flat-square&label=users" alt="Chrome Web Store users" />
+  <img src="https://img.shields.io/badge/users-870%2B-4285F4?style=flat-square" alt="870+ users" />/>
   <img src="https://img.shields.io/chrome-web-store/rating/nfplcciocockpnjlpfhnkjfkkmkmklpj?style=flat-square" alt="Chrome Web Store rating" />
   <img src="https://img.shields.io/chrome-web-store/v/nfplcciocockpnjlpfhnkjfkkmkmklpj?style=flat-square&label=version" alt="Chrome Web Store version" />
 </p>
@@ -77,29 +77,49 @@ A CRM for creators who run communities on Skool: a web app plus a Chrome extensi
 
 ---
 
-## What people said
+## 💬 What people said
 
-Public posts from the Goosify community, quoted word for word.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-> "This is the FIRST time we've had a dev that is communicating direct to the users. And the feedback has been AMAZING!!!"
->
-> **Goose Dunlavey**, founder of Goosify
+🚀 **"This is the FIRST time we've had a dev that is communicating direct to the users. And the feedback has been AMAZING!!!"**
 
-> "Everything got so much more streamlined and better since he stepped in!!"
->
-> **Rositsa**, community lead
+— **Goose Dunlavey**, founder of Goosify
 
-> "when the community notices, that's how you know you've won"
->
-> **Yahya**, Goosify team
+</td>
+<td width="50%" valign="top">
 
-> "you should save it cause it's 100 times clearer than any of the other stuff I've gone through."
->
-> **Cheryl**, Skool creator, on a written walkthrough
+⚡ **"Everything got so much more streamlined and better since he stepped in!!"**
 
-> "always fast responses. We appreciate you, you are doing a great job."
->
-> **Ossie**, Skool creator
+— **Rositsa**, community lead
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+🏆 **"when the community notices, that's how you know you've won"**
+
+— **Yahya**, Goosify team
+
+</td>
+<td width="50%" valign="top">
+
+📖 **"you should save it cause it's 100 times clearer than any of the other stuff I've gone through."**
+
+— **Cheryl**, Skool creator
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+
+🙌 **"always fast responses. We appreciate you, you are doing a great job."** — **Ossie**, Skool creator
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -125,14 +145,10 @@ Public posts from the Goosify community, quoted word for word.
 
 ---
 
-## A bit about me
-
-I studied pharmacy, then learned to build by building with AI. I am a generalist on purpose: I learn a field fast, find the simple version of it, and put agents to work on it.
-
 ## Get in touch
 
 - LinkedIn: [shubham-borad](https://www.linkedin.com/in/shubham-borad-5b1224230/)
-- Email: [shubhampatel03.22@gmail.com](mailto:shubhampatel03.22@gmail.com)
+- Email: [dev@wolf-ai.com.au](mailto:dev@wolf-ai.com.au)
 - Wolf AI: [wolf-ai.com.au](https://www.wolf-ai.com.au/)
 - YourBuild: [yourbuild.ai](https://yourbuild.ai/)
 
